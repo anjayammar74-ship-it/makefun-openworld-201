@@ -1,0 +1,6 @@
+[
+  { "name": "1-play.jpg", "query": "?shot=play&seed=204" },
+  { "name": "2-high-sea.jpg", "query": "?shot=high&seed=204" },
+  { "name": "3-title.jpg", "query": "?shot=start&seed=204" },
+  { "name": "4-moon-gate.jpg", "query": "?shot=end&seed=204" }
+]

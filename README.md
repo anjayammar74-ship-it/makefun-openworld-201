@@ -1,5 +1,9 @@
 # Moonfall Tides — raise and lower the sea to walk a drowned kingdom and ring its nine tide bells (8 shores, 12 landmarks, 9 bells, 18 pearls)
 
+[![make.fun](https://make.fun/badge/best-open-world-game-20261224-0000.svg)](https://make.fun/c/best-open-world-game-20261224-0000)
+[![rank](https://make.fun/badge/best-open-world-game-20261224-0000/anjayammar74-ship-it/makefun-openworld-201/rank.svg)](https://make.fun/c/best-open-world-game-20261224-0000)
+[![reward](https://make.fun/badge/best-open-world-game-20261224-0000/anjayammar74-ship-it/makefun-openworld-201/reward.svg)](https://make.fun/c/best-open-world-game-20261224-0000)
+
 An open-world browser game for the make.fun **best-open-world-game** competition
 (`best-open-world-game-20261224-0000`). You are the tide-keeper of a drowned
 kingdom, and the sea obeys your moon: lower it to bare the seabed streets,
